@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/search_empty_state.dart';
-import 'package:hybrid_search_demo/presentation/screens/search_query_input_bar.dart';
-import 'package:hybrid_search_demo/presentation/screens/search_tab.dart';
-import 'package:hybrid_search_demo/domain/search_with_metadata_result.dart';
-import 'package:hybrid_search_demo/presentation/widgets/batch_panel.dart';
-import 'package:hybrid_search_demo/presentation/widgets/entry_detail_sheet.dart';
-import 'package:hybrid_search_demo/presentation/widgets/log_panel.dart';
-import 'package:hybrid_search_demo/presentation/widgets/related_query_suggestions.dart';
-import 'package:hybrid_search_demo/presentation/widgets/result_card.dart';
-import 'package:hybrid_search_demo/presentation/widgets/timing_chart.dart';
+import 'package:hybrid_search_demo/presentation/screens/search/search_empty_state.dart';
+import 'package:hybrid_search_demo/presentation/screens/search/search_query_input_bar.dart';
+import 'package:hybrid_search_demo/presentation/screens/search/search_tab.dart';
+import 'package:hybrid_search_demo/domain/search/search_with_metadata_result.dart';
+import 'package:hybrid_search_demo/presentation/widgets/batch/batch_panel.dart';
+import 'package:hybrid_search_demo/presentation/widgets/entry_detail/entry_detail_sheet.dart';
+import 'package:hybrid_search_demo/presentation/widgets/log/log_panel.dart';
+import 'package:hybrid_search_demo/presentation/widgets/common/related_query_suggestions.dart';
+import 'package:hybrid_search_demo/presentation/widgets/common/result_card.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_chart.dart';
 
 /// Holds transient UI state for the Search tab (results, batch, loading flags).
 final class SearchTabState extends State<SearchTab> {

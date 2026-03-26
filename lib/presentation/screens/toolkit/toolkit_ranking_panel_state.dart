@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/toolkit_api_row.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_const_row.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_ranking_panel.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_api_row.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_const_row.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_ranking_panel.dart';
 
 /// Rebuilds whenever the text controllers notify listeners.
 final class ToolkitRankingPanelState extends State<ToolkitRankingPanel> {

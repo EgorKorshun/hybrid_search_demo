@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:hybrid_search_demo/domain/search_service.dart';
+import 'package:hybrid_search_demo/domain/search/search_service.dart';
 
 /// High-level summary of engine readiness and active rerank preset.
 final class ConfigLabStatusCard extends StatelessWidget {

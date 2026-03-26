@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/timing_chart_badge.dart';
-import 'package:hybrid_search_demo/presentation/widgets/timing_chart_count_chip.dart';
-import 'package:hybrid_search_demo/presentation/widgets/timing_chart_phase_row.dart';
-import 'package:hybrid_search_demo/presentation/widgets/timing_phase_descriptor.dart';
-import 'package:hybrid_search_demo/presentation/widgets/timing_phase_key.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_chart_badge.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_chart_count_chip.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_chart_phase_row.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_phase_descriptor.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_phase_key.dart';
 
 /// Horizontal stacked bar chart for per-phase search latency.
 final class TimingChart extends StatelessWidget {

@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:hybrid_search_demo/domain/bag_of_words_embedding.dart';
+import 'package:hybrid_search_demo/domain/embedding/bag_of_words_embedding.dart';
 
 void main() {
   group('BagOfWordsEmbedding', () {

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/config_lab_tab.dart';
-import 'package:hybrid_search_demo/presentation/screens/home_screen.dart';
-import 'package:hybrid_search_demo/presentation/screens/search_tab.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_tab.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_tab.dart';
+import 'package:hybrid_search_demo/presentation/screens/home/home_screen.dart';
+import 'package:hybrid_search_demo/presentation/screens/search/search_tab.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_tab.dart';
 
 /// Manages bottom navigation state while keeping each tab subtree alive.
 final class HomeScreenState extends State<HomeScreen> {

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/related_query_suggestions.dart';
+import 'package:hybrid_search_demo/presentation/widgets/common/related_query_suggestions.dart';
 
 void main() {
   group('relatedQueriesFor', () {

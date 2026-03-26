@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/timing_phase_descriptor.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_phase_descriptor.dart';
 
 /// One legend row with a mini progress bar for a single phase.
 final class TimingChartPhaseRow extends StatelessWidget {

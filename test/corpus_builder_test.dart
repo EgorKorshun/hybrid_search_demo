@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/domain/corpus_builder.dart';
-import 'package:hybrid_search_demo/domain/faq_dataset.dart';
+import 'package:hybrid_search_demo/domain/corpus/corpus_builder.dart';
+import 'package:hybrid_search_demo/domain/corpus/faq_dataset.dart';
 
 void main() {
   group('buildSearchEntries', () {

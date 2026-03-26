@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/toolkit_ranking_panel.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_section_header.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_tab.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_float16_panel.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_ranking_panel.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_section_header.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_tab.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_float16_panel.dart';
 
 /// Owns controllers shared between toolkit experiments.
 final class ToolkitTabState extends State<ToolkitTab> {

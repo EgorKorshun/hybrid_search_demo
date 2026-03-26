@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
-import 'package:hybrid_search_demo/domain/category_boost_reranker.dart';
-import 'package:hybrid_search_demo/domain/corpus_builder.dart';
-import 'package:hybrid_search_demo/domain/reranker_mode.dart';
-import 'package:hybrid_search_demo/domain/search_with_metadata_result.dart';
-import 'package:hybrid_search_demo/domain/simple_embedder.dart';
+import 'package:hybrid_search_demo/domain/corpus/corpus_builder.dart';
+import 'package:hybrid_search_demo/domain/embedding/simple_embedder.dart';
+import 'package:hybrid_search_demo/domain/search/category_boost_reranker.dart';
+import 'package:hybrid_search_demo/domain/search/reranker_mode.dart';
+import 'package:hybrid_search_demo/domain/search/search_with_metadata_result.dart';
 
 /// Facade around [HybridSearchEngine] used by the Flutter UI layer.
 ///

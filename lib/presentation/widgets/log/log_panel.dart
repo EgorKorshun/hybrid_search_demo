@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/log_panel_state.dart';
+import 'package:hybrid_search_demo/presentation/widgets/log/log_panel_state.dart';
 
 /// Collapsible console fed by `package:logging` records.
 final class LogPanel extends StatefulWidget {

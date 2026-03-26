@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/timing_phase_key.dart';
+import 'package:hybrid_search_demo/presentation/widgets/timing/timing_phase_key.dart';
 
 /// Presentation metadata for a timing slice in the search timing chart.
 final class TimingPhaseDescriptor {

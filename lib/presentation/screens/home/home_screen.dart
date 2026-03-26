@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/home_screen_state.dart';
-import 'package:hybrid_search_demo/domain/search_service.dart';
+import 'package:hybrid_search_demo/presentation/screens/home/home_screen_state.dart';
+import 'package:hybrid_search_demo/domain/search/search_service.dart';
 
 /// Primary navigation shell with three tabs: Search, Toolkit, Config Lab.
 final class HomeScreen extends StatefulWidget {

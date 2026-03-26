@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'package:hybrid_search_demo/app/app_initialization_screen.dart';
-import 'package:hybrid_search_demo/presentation/screens/home_screen.dart';
+import 'package:hybrid_search_demo/presentation/screens/home/home_screen.dart';
 
 /// Handles async engine bootstrap and swaps between splash, error, and home UI.
 final class AppInitializationScreenState

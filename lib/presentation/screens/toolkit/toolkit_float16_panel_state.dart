@@ -3,10 +3,10 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/toolkit_api_row.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_float16_panel.dart';
-import 'package:hybrid_search_demo/presentation/screens/toolkit_section_header.dart';
-import 'package:hybrid_search_demo/domain/float16_sample_encoder.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_api_row.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_float16_panel.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_section_header.dart';
+import 'package:hybrid_search_demo/domain/embedding/float16_sample_encoder.dart';
 
 /// Holds decode output after the user runs the sample demo.
 final class ToolkitFloat16PanelState extends State<ToolkitFloat16Panel> {

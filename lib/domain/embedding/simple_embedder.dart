@@ -1,6 +1,6 @@
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/domain/bag_of_words_embedding.dart';
+import 'package:hybrid_search_demo/domain/embedding/bag_of_words_embedding.dart';
 
 /// Lightweight [Embedder] that maps text to a 32-D bag-of-words vector.
 ///

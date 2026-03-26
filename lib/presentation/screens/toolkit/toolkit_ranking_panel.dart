@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/toolkit_ranking_panel_state.dart';
+import 'package:hybrid_search_demo/presentation/screens/toolkit/toolkit_ranking_panel_state.dart';
 
 /// Live playground for static `SearchRanking` helpers.
 final class ToolkitRankingPanel extends StatefulWidget {

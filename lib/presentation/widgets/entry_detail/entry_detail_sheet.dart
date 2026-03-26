@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/entry_detail_code_box.dart';
-import 'package:hybrid_search_demo/presentation/widgets/entry_detail_map_display.dart';
-import 'package:hybrid_search_demo/presentation/widgets/entry_detail_metric_badge.dart';
-import 'package:hybrid_search_demo/presentation/widgets/entry_detail_round_trip_row.dart';
-import 'package:hybrid_search_demo/presentation/widgets/entry_detail_section_title.dart';
+import 'package:hybrid_search_demo/presentation/widgets/entry_detail/entry_detail_code_box.dart';
+import 'package:hybrid_search_demo/presentation/widgets/entry_detail/entry_detail_map_display.dart';
+import 'package:hybrid_search_demo/presentation/widgets/entry_detail/entry_detail_metric_badge.dart';
+import 'package:hybrid_search_demo/presentation/widgets/entry_detail/entry_detail_round_trip_row.dart';
+import 'package:hybrid_search_demo/presentation/widgets/entry_detail/entry_detail_section_title.dart';
 
 /// Modal sheet that inspects a [SearchResult] and validates `toMap` plumbing.
 final class EntryDetailSheet extends StatelessWidget {

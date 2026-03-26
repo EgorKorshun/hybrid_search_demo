@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/search_tab_state.dart';
-import 'package:hybrid_search_demo/domain/search_service.dart';
+import 'package:hybrid_search_demo/presentation/screens/search/search_tab_state.dart';
+import 'package:hybrid_search_demo/domain/search/search_service.dart';
 
 /// Primary surface for interactive hybrid search, batch queries, and logs.
 final class SearchTab extends StatefulWidget {

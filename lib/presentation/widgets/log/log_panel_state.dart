@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:hybrid_search_demo/presentation/widgets/log_line.dart';
-import 'package:hybrid_search_demo/presentation/widgets/log_panel.dart';
+import 'package:hybrid_search_demo/presentation/widgets/log/log_line.dart';
+import 'package:hybrid_search_demo/presentation/widgets/log/log_panel.dart';
 
 /// Expansion + auto-scroll behaviour for [LogPanel].
 final class LogPanelState extends State<LogPanel> {

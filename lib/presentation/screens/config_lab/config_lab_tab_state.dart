@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/screens/config_lab_code_block.dart';
-import 'package:hybrid_search_demo/presentation/screens/config_lab_lifecycle_row.dart';
-import 'package:hybrid_search_demo/presentation/screens/config_lab_reranker_option.dart';
-import 'package:hybrid_search_demo/presentation/screens/config_lab_section_header.dart';
-import 'package:hybrid_search_demo/presentation/screens/config_lab_slider_row.dart';
-import 'package:hybrid_search_demo/presentation/screens/config_lab_status_card.dart';
-import 'package:hybrid_search_demo/presentation/screens/config_lab_tab.dart';
-import 'package:hybrid_search_demo/domain/reranker_mode.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_code_block.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_lifecycle_row.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_reranker_option.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_section_header.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_slider_row.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_status_card.dart';
+import 'package:hybrid_search_demo/presentation/screens/config_lab/config_lab_tab.dart';
+import 'package:hybrid_search_demo/domain/search/reranker_mode.dart';
 
 /// Mutable UI state backing [ConfigLabTab].
 final class ConfigLabTabState extends State<ConfigLabTab> {

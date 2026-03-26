@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:hybrid_search_demo/domain/float16_sample_encoder.dart';
+import 'package:hybrid_search_demo/domain/embedding/float16_sample_encoder.dart';
 
 void main() {
   group('Float16SampleEncoder', () {

@@ -66,4 +66,3 @@ See the package README on [pub.dev](https://pub.dev/packages/flutter_hybrid_sear
 ## License
 
 See the `flutter_hybrid_search` package license (MIT). This demo follows the same spirit for sample code.
-# flutter_hybrid_search_demo

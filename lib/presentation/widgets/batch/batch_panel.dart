@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hybrid_search/flutter_hybrid_search.dart';
 
-import 'package:hybrid_search_demo/presentation/widgets/batch_result_row.dart';
+import 'package:hybrid_search_demo/presentation/widgets/batch/batch_result_row.dart';
 
 /// Visualises every query/result pair returned by `searchBatch`.
 final class BatchPanel extends StatelessWidget {

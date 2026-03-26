@@ -94,9 +94,10 @@ packages:
   flutter_hybrid_search:
     dependency: "direct main"
     description:
-      path: "../flutter_hybrid_search"
-      relative: true
-    source: path
+      name: flutter_hybrid_search
+      sha256: "649b3a07a968350dde158be729e44fcc7e30d47e599f0fd912d2cdfef2b8919c"
+      url: "https://pub.dev"
+    source: hosted
     version: "1.1.0"
   flutter_lints:
     dependency: "direct dev"

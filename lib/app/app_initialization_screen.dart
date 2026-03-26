@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
 
 import 'package:hybrid_search_demo/app/app_initialization_screen_state.dart';
-import 'package:hybrid_search_demo/domain/search_service.dart';
+import 'package:hybrid_search_demo/domain/search/search_service.dart';
 
 /// Splash / error gate shown while [SearchService.initialize] runs.
 ///

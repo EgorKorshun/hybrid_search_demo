@@ -5,7 +5,7 @@ import 'package:logging/logging.dart';
 
 import 'package:hybrid_search_demo/app/app_initialization_screen.dart';
 import 'package:hybrid_search_demo/app/hybrid_search_demo_app.dart';
-import 'package:hybrid_search_demo/domain/search_service.dart';
+import 'package:hybrid_search_demo/domain/search/search_service.dart';
 
 /// Coordinates logging subscriptions and wires the [MaterialApp] theme graph.
 final class HybridSearchDemoAppState extends State<HybridSearchDemoApp> {
