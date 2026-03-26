@@ -1,0 +1,25 @@
+name: hybrid_search_demo
+description: Demo app showcasing flutter_hybrid_search 1.1.0 features.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_hybrid_search:
+    path: ../flutter_hybrid_search
+  sqflite_common_ffi: ^2.4.0+2
+  logging: ^1.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
