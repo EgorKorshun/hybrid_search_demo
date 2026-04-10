@@ -22,35 +22,39 @@ final class ConfigLabStatusCard extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.all(14.0),
         child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             Icon(
               ready ? Icons.check_circle : Icons.pending_outlined,
               color: ready ? Colors.green : Colors.orange,
             ),
             const SizedBox(width: 12.0),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(
-                  ready ? 'Engine initialised' : 'Engine not initialised',
-                  style: TextStyle(
-                    fontWeight: FontWeight.bold,
-                    color:
-                        ready ? Colors.green.shade700 : Colors.orange.shade700,
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(
+                    ready ? 'Engine initialised' : 'Engine not initialised',
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      color: ready
+                          ? Colors.green.shade700
+                          : Colors.orange.shade700,
+                    ),
                   ),
-                ),
-                Text(
-                  ready
-                      ? '${searchService.entryCount} entries · '
-                          'cacheSize=${searchService.embedCacheSize} · '
-                          '${searchService.rerankerMode.label}'
-                      : 'Call initialize() to start the engine.',
-                  style: Theme.of(context)
-                      .textTheme
-                      .bodySmall
-                      ?.copyWith(color: colorScheme.outline),
-                ),
-              ],
+                  Text(
+                    ready
+                        ? '${searchService.entryCount} entries · '
+                            'cacheSize=${searchService.embedCacheSize} · '
+                            '${searchService.rerankerMode.label}'
+                        : 'Call initialize() to start the engine.',
+                    style: Theme.of(context)
+                        .textTheme
+                        .bodySmall
+                        ?.copyWith(color: colorScheme.outline),
+                  ),
+                ],
+              ),
             ),
           ],
         ),

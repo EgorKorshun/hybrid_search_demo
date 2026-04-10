@@ -17,7 +17,12 @@ final class HybridSearchDemoAppState extends State<HybridSearchDemoApp> {
   void initState() {
     super.initState();
 
+    // Иерархия нужна, чтобы уровень задавался на `HybridSearchEngine` и доходили
+    // FINE / FINEST (кэш эмбеддингов, тайминги поиска).
+    hierarchicalLoggingEnabled = true;
     Logger.root.level = Level.ALL;
+    Logger('HybridSearchEngine').level = Level.ALL;
+
     _logSubscription =
         Logger('HybridSearchEngine').onRecord.listen((LogRecord record) {
       if (mounted) {

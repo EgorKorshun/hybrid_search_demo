@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
 
-/// Single log record row with level-based colouring.
+/// Single log record: полные поля [LogRecord] (время, уровень, сообщение, error, stackTrace).
 final class LogLine extends StatelessWidget {
   /// Creates the line.
   const LogLine(this.record, {super.key});
@@ -10,48 +10,88 @@ final class LogLine extends StatelessWidget {
   final LogRecord record;
 
   Color _levelColor() => switch (record.level.value) {
+        >= 1200 => Colors.purpleAccent,
+        >= 1000 => Colors.redAccent,
         >= 900 => Colors.red,
         >= 800 => Colors.orange,
         >= 700 => Colors.yellow,
+        >= 500 => Colors.lightGreenAccent,
         _ => Colors.greenAccent,
-      };
-
-  String _levelLabel() => switch (record.level.value) {
-        >= 900 => 'SEVERE',
-        >= 800 => 'WARN ',
-        >= 700 => 'INFO ',
-        >= 500 => 'FINE ',
-        _ => 'TRACE',
       };
 
   @override
   Widget build(BuildContext context) {
     final Color color = _levelColor();
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 2.0),
-      child: Row(
+      padding: const EdgeInsets.symmetric(vertical: 6.0),
+      child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Expanded(
+                child: RichText(
+                  text: TextSpan(
+                    style: const TextStyle(
+                      color: Colors.white38,
+                      fontSize: 9.0,
+                      fontFamily: 'monospace',
+                      height: 1.2,
+                    ),
+                    children: <TextSpan>[
+                      TextSpan(
+                        text: '${record.time.toIso8601String()}  '
+                            '#${record.sequenceNumber}  '
+                            '${record.loggerName}  ',
+                      ),
+                      TextSpan(
+                        text: record.level.name,
+                        style: TextStyle(
+                          color: color,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4.0),
           Text(
-            _levelLabel(),
+            record.message,
             style: TextStyle(
-              color: color,
-              fontSize: 10.0,
-              fontWeight: FontWeight.bold,
+              color: Colors.white.withValues(alpha: 0.85),
+              fontSize: 11.0,
               fontFamily: 'monospace',
+              height: 1.35,
             ),
           ),
-          const SizedBox(width: 8.0),
-          Expanded(
-            child: Text(
-              record.message,
+          if (record.error != null) ...<Widget>[
+            const SizedBox(height: 6.0),
+            Text(
+              'error: ${record.error}',
               style: const TextStyle(
-                color: Colors.white70,
+                color: Colors.redAccent,
                 fontSize: 10.0,
                 fontFamily: 'monospace',
+                height: 1.3,
               ),
             ),
-          ),
+          ],
+          if (record.stackTrace != null) ...<Widget>[
+            const SizedBox(height: 4.0),
+            SelectableText(
+              record.stackTrace.toString(),
+              style: const TextStyle(
+                color: Colors.orangeAccent,
+                fontSize: 9.0,
+                fontFamily: 'monospace',
+                height: 1.25,
+              ),
+            ),
+          ],
         ],
       ),
     );
